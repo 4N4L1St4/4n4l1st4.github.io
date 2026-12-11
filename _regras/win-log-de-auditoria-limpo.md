@@ -69,7 +69,7 @@ Para o evento 104, a regra é a mesma trocando `service: system` e `EventID: 104
 </group>
 ```
 
-Na regra Wazuh a técnica aparece como **T1070.001**, a numeração antiga. Na versão 18 do ATT&CK ela passou a
+Na regra Wazuh a técnica aparece como **T1070.001**, a numeração antiga. Nas versões mais recentes do ATT&CK ela passou a
 ser **T1685.005** (tática *Defense Impairment*), mas a base MITRE embutida no Wazuh ainda não conhece o código
 novo e mostraria um aviso ao carregar a regra.
 

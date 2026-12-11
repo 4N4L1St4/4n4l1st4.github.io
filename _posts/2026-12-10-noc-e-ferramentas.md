@@ -1,9 +1,13 @@
 ---
 title: "NOC: o que faz e as ferramentas Zabbix, Grafana, phpIPAM e GLPI"
+icone: chart-line
 date: 2026-12-10 09:10:00 -0300
 categories: [Fundamentos, Operações]
 tags: [fundamentos, noc, monitoramento, zabbix, grafana, glpi]
 description: "O papel do Centro de Operações de Rede, como ele se diferencia do SOC e as ferramentas open source mais usadas."
+image:
+  path: /assets/img/posts/noc-e-ferramentas.webp
+  alt: "Capa: NOC: o que faz e as ferramentas Zabbix, Grafana, phpIPAM e GLPI"
 ---
 
 O **NOC** (*Network Operations Center*) cuida para que a infraestrutura **funcione**. O **SOC**

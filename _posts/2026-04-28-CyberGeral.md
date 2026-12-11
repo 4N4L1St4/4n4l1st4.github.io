@@ -1,12 +1,13 @@
 ---
 title: "Explicações gerais de Cibersegurança"
+icone: book
 date: 2026-04-28 16:30:00 -0300
 categories: [Blue Team, Nivel 1, Red Team]
 tags: [Teorica]
 description: "Vamos deixar tudo que voce precisa saber para começar."
 image:
-  path: /assets/img/PROgeral.png
-  alt: Ilustração de um computador moderno com elementos de código e processamento
+  path: /assets/img/posts/CyberGeral.webp
+  alt: "Capa: Explicações gerais de Cibersegurança"
 ---
 
  🔵 1. Blue Team: Introdução à Segurança da Informação

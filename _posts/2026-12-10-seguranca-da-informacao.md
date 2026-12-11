@@ -1,9 +1,13 @@
 ---
 title: "Segurança da Informação: CIA, ameaça, vulnerabilidade, risco e controles"
+icone: shield-halved
 date: 2026-12-10 08:00:00 -0300
 categories: [Fundamentos, Conceitos]
 tags: [fundamentos, cia, risco, controles]
 description: "O vocabulário básico de toda a área: o que proteger, do que proteger e como medir e reduzir o risco."
+image:
+  path: /assets/img/posts/seguranca-da-informacao.webp
+  alt: "Capa: Segurança da Informação: CIA, ameaça, vulnerabilidade, risco e controles"
 ---
 
 Antes de falar de SIEM, malware ou pentest, é preciso dominar cinco palavras: **ativo**, **ameaça**,

@@ -1,9 +1,13 @@
 ---
 title: "HTTP e HTTPS: requisições, respostas, cabeçalhos e TLS"
+icone: lock
 date: 2026-12-10 09:00:00 -0300
 categories: [Fundamentos, Redes]
 tags: [fundamentos, redes, http, tls, web]
 description: "A anatomia de uma requisição web, métodos, códigos de status, cabeçalhos que importam para segurança e o que o TLS protege (e o que não protege)."
+image:
+  path: /assets/img/posts/http-https.webp
+  alt: "Capa: HTTP e HTTPS: requisições, respostas, cabeçalhos e TLS"
 ---
 
 A maior parte do tráfego de uma empresa é **HTTP/HTTPS**, inclusive o de muitos malwares, que se escondem no

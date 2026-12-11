@@ -26,3 +26,7 @@ Este espaço é dedicado a concentrar planos de estudos, além de ser um ponto d
 #### Conecte-se Comigo
 
 * **LinkedIn:** [https://www.linkedin.com/in/gabriel-oliveira-215812184/](https://www.linkedin.com/in/gabriel-oliveira-215812184/)
+
+---
+
+<small>Ícones das capas: [Font Awesome Free](https://fontawesome.com/) (licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).</small>

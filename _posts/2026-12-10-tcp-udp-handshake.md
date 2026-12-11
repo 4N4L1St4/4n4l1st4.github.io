@@ -1,9 +1,13 @@
 ---
 title: "TCP e UDP: portas, three-way handshake e flags"
+icone: handshake
 date: 2026-12-10 08:30:00 -0300
 categories: [Fundamentos, Redes]
 tags: [fundamentos, redes, tcp, udp, wireshark]
 description: "A camada de transporte na prática: diferenças entre TCP e UDP, como uma conexão nasce e morre e como reconhecer scans e floods."
+image:
+  path: /assets/img/posts/tcp-udp-handshake.webp
+  alt: "Capa: TCP e UDP: portas, three-way handshake e flags"
 ---
 
 O IP leva o pacote até a máquina certa. A **camada de transporte** leva até o **programa** certo dentro dela,

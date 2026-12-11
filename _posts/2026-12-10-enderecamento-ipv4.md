@@ -1,9 +1,13 @@
 ---
 title: "Endereçamento IPv4: máscara, CIDR e faixas especiais"
+icone: network-wired
 date: 2026-12-10 08:20:00 -0300
 categories: [Fundamentos, Redes]
 tags: [fundamentos, redes, ipv4, cidr]
 description: "Como ler um endereço IP, calcular sub-redes e reconhecer faixas privadas e especiais nos logs."
+image:
+  path: /assets/img/posts/enderecamento-ipv4.webp
+  alt: "Capa: Endereçamento IPv4: máscara, CIDR e faixas especiais"
 ---
 
 Todo log de firewall, proxy ou SIEM tem um campo `src_ip` e um `dst_ip`. Saber ler esses números, e dizer

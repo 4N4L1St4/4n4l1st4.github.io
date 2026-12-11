@@ -1,9 +1,13 @@
 ---
 title: "Modelos OSI e TCP/IP: como os dados atravessam a rede"
+icone: layer-group
 date: 2026-12-10 08:10:00 -0300
 categories: [Fundamentos, Redes]
 tags: [fundamentos, redes, osi, tcp/ip]
 description: "As camadas da comunicação em rede, o encapsulamento e como usar esse mapa para investigar falhas e ataques."
+image:
+  path: /assets/img/posts/modelo-osi-tcpip.webp
+  alt: "Capa: Modelos OSI e TCP/IP: como os dados atravessam a rede"
 ---
 
 Quando você abre um site, sua mensagem passa por várias "etapas" até virar sinal elétrico no cabo e voltar a

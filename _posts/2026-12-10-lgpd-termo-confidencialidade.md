@@ -1,9 +1,13 @@
 ---
 title: "LGPD na prática: o que um termo de confidencialidade com fornecedor precisa ter"
+icone: scale-balanced
 date: 2026-12-10 09:20:00 -0300
 categories: [Fundamentos, Governança e Normas]
 tags: [fundamentos, lgpd, governança, terceiros]
 description: "Conceitos básicos da LGPD e um checklist dos elementos de um termo de confidencialidade e proteção de dados para fornecedores e POCs."
+image:
+  path: /assets/img/posts/lgpd-termo-confidencialidade.webp
+  alt: "Capa: LGPD na prática: o que um termo de confidencialidade com fornecedor precisa ter"
 ---
 
 Sempre que um fornecedor vai acessar dados da empresa, seja num contrato, num suporte ou numa **prova de

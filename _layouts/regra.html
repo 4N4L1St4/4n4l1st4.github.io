@@ -1,12 +1,15 @@
 ---
-layout: page
+layout: default
 ---
+<!-- herda direto do default: só assim o tema aplica refactor-content (correção dos blocos de código) -->
 {% case page.teste %}
   {% when "Produção" %}{% assign cor = "bg-success" %}{% assign aviso = "Pode ser testada em produção seguindo o passo a passo." %}
   {% when "Homologação" %}{% assign cor = "bg-warning text-dark" %}{% assign aviso = "Teste somente em ambiente de homologação." %}
   {% else %}{% assign cor = "bg-danger" %}{% assign aviso = "Teste somente em laboratório isolado." %}
 {% endcase %}
+<article class="px-1">
 <h1 class="dynamic-title">{{ page.title }}</h1>
+<div class="content">
 <p class="text-muted">{{ page.resumo }}</p>
 
 <div class="table-responsive">
@@ -26,3 +29,5 @@ layout: page
 
 <hr>
 <p><a href="{{ '/deteccao/' | relative_url }}">&larr; Todas as regras de detecção</a></p>
+</div>
+</article>

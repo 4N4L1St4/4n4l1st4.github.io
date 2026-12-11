@@ -171,6 +171,9 @@ collections:
   tabs:
     output: true
     sort_by: order
+  regras:
+    output: true
+    sort_by: title
 
 defaults:
   - scope:
@@ -193,6 +196,12 @@ defaults:
     values:
       layout: page
       permalink: /:title/
+  - scope:
+      path: ""
+      type: regras
+    values:
+      layout: regra
+      permalink: /deteccao/:name/
 
 sass:
   style: compressed

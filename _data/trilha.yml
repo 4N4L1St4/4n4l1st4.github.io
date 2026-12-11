@@ -30,27 +30,27 @@
   icone: fas fa-chess-rook
   cor: "#388bfd"
   resumo: "Engenharia de detecção, forense e arquitetura de defesa."
-- id: red-n1
-  nome: Red Team N1
+- id: purple-n1
+  nome: Purple Team N1
   nivel: "Nível 4"
-  categoria: Red Team
+  categoria: Purple Team
   tema: N1
-  icone: fas fa-user-secret
-  cor: "#f85149"
-  resumo: "Como o atacante pensa: reconhecimento, exploração e o que cada técnica deixa nos logs."
-- id: red-n2
-  nome: Red Team N2
+  icone: fas fa-handshake
+  cor: "#bc8cff"
+  resumo: "O que é Purple Team, laboratório e emulação de técnicas com Atomic Red Team para provar que a detecção funciona."
+- id: purple-n2
+  nome: Purple Team N2
   nivel: "Nível 5"
-  categoria: Red Team
+  categoria: Purple Team
   tema: N2
-  icone: fas fa-crosshairs
-  cor: "#f85149"
-  resumo: "Movimento lateral, Active Directory e persistência, sempre com a visão da detecção."
-- id: red-n3
-  nome: Red Team N3
+  icone: fas fa-bug-slash
+  cor: "#bc8cff"
+  resumo: "Reproduzir PoCs de vulnerabilidades conhecidas em laboratório e sustentar o ciclo de gestão de vulnerabilidades."
+- id: purple-n3
+  nome: Purple Team N3
   nivel: "Nível 6"
-  categoria: Red Team
+  categoria: Purple Team
   tema: N3
-  icone: fas fa-skull
-  cor: "#f85149"
-  resumo: "Emulação de adversários e exercícios de Purple Team."
+  icone: fas fa-arrows-spin
+  cor: "#bc8cff"
+  resumo: "Programa contínuo: emulação de adversários, validação de controles e métricas de cobertura."

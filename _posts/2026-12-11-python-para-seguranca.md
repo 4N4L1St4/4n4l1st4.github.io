@@ -1,7 +1,7 @@
 ---
 title: "Python para o analista de segurança: logs, IOCs e APIs"
 icone: code
-date: 2026-12-11 11:10:00 -0300
+date: 2026-12-10 15:10:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, python, automação, api, virustotal]
 description: "O Python que o analista usa no dia a dia: ler e resumir logs, extrair IOCs de texto, consultar a API do VirusTotal e enviar notificações, com scripts completos."

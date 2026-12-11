@@ -1,7 +1,7 @@
 ---
 title: "Ataques comuns: phishing, malware, força bruta e man-in-the-middle"
 icone: bug
-date: 2026-12-11 08:40:00 -0300
+date: 2026-12-10 12:10:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, phishing, malware, ransomware, força bruta, mitm]
 description: "Como funcionam os ataques que mais aparecem num SOC, que rastros deixam nos logs e quais controles reduzem cada um."

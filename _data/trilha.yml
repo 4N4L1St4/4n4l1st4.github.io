@@ -1,0 +1,56 @@
+# Trilha de estudos, do básico ao avançado. A ordem das aulas dentro de cada nível segue o date: dos posts.
+- id: fundamentos
+  nome: Fundamentos
+  nivel: "Nível 0"
+  categoria: Fundamentos
+  icone: fas fa-cubes
+  cor: "#a371f7"
+  resumo: "Redes, protocolos, conceitos de segurança e normas: a base para entender o que é normal antes de caçar o anormal."
+- id: blue-n1
+  nome: Blue Team N1
+  nivel: "Nível 1"
+  categoria: Blue Team
+  tema: N1
+  icone: fas fa-user-shield
+  cor: "#388bfd"
+  resumo: "O dia a dia do analista de SOC: logs, SIEM, EDR, triagem de alertas e resposta a incidentes."
+- id: blue-n2
+  nome: Blue Team N2
+  nivel: "Nível 2"
+  categoria: Blue Team
+  tema: N2
+  icone: fas fa-shield-halved
+  cor: "#388bfd"
+  resumo: "Kill chain, táticas do ATT&CK, Sysmon e caça a ameaças guiada por hipóteses."
+- id: blue-n3
+  nome: Blue Team N3
+  nivel: "Nível 3"
+  categoria: Blue Team
+  tema: N3
+  icone: fas fa-chess-rook
+  cor: "#388bfd"
+  resumo: "Engenharia de detecção, forense e arquitetura de defesa."
+- id: red-n1
+  nome: Red Team N1
+  nivel: "Nível 4"
+  categoria: Red Team
+  tema: N1
+  icone: fas fa-user-secret
+  cor: "#f85149"
+  resumo: "Como o atacante pensa: reconhecimento, exploração e o que cada técnica deixa nos logs."
+- id: red-n2
+  nome: Red Team N2
+  nivel: "Nível 5"
+  categoria: Red Team
+  tema: N2
+  icone: fas fa-crosshairs
+  cor: "#f85149"
+  resumo: "Movimento lateral, Active Directory e persistência, sempre com a visão da detecção."
+- id: red-n3
+  nome: Red Team N3
+  nivel: "Nível 6"
+  categoria: Red Team
+  tema: N3
+  icone: fas fa-skull
+  cor: "#f85149"
+  resumo: "Emulação de adversários e exercícios de Purple Team."

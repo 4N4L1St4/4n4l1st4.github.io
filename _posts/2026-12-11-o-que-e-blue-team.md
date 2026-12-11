@@ -1,7 +1,7 @@
 ---
 title: "O que é Blue Team: funções, ciclo de trabalho e ferramentas"
 icone: user-shield
-date: 2026-12-11 08:00:00 -0300
+date: 2026-12-10 12:00:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, soc, csirt, carreira]
 description: "Quem defende a organização, como o trabalho é dividido entre SOC, CSIRT e engenharia, e quais ferramentas e frameworks sustentam a defesa."
@@ -81,7 +81,7 @@ Para estudar, dá para montar quase tudo com ferramentas gratuitas: **Wazuh** ou
 
 ## Por onde começar
 
-1. Domine os [Fundamentos](/fundamentos/): redes, protocolos, sistemas.
+1. Domine os [Fundamentos](/trilha/#fundamentos): redes, protocolos, sistemas.
 2. Aprenda a **ler logs** do Windows e do Linux.
 3. Monte um laboratório com um SIEM gratuito e gere seus próprios eventos.
 4. Pratique em plataformas como **TryHackMe** (trilha SOC Level 1), **LetsDefend**, **CyberDefenders** e

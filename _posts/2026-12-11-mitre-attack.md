@@ -1,7 +1,7 @@
 ---
 title: "MITRE ATT&CK: táticas, técnicas e como usar na defesa"
 icone: table-cells
-date: 2026-12-11 09:10:00 -0300
+date: 2026-12-10 13:00:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, mitre att&ck, ttp, detecção]
 description: "Como o ATT&CK é organizado, as táticas atuais, como ler uma técnica e como usar a matriz para medir a cobertura de detecção."

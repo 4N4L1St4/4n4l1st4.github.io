@@ -1,7 +1,7 @@
 ---
 title: "Playbooks de resposta: como escrever e um modelo para phishing"
 icone: clipboard-list
-date: 2026-12-11 11:00:00 -0300
+date: 2026-12-10 14:20:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, playbook, resposta a incidentes, phishing, soar]
 description: "O que é um playbook de resposta, a estrutura que funciona na prática, pontos de decisão e um playbook completo de phishing pronto para adaptar."

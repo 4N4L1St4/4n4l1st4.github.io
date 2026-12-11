@@ -1,7 +1,7 @@
 ---
 title: "Splunk na prática: SPL para investigação"
 icone: magnifying-glass
-date: 2026-12-11 10:00:00 -0300
+date: 2026-12-10 13:20:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, splunk, spl, siem, investigação]
 description: "Arquitetura básica do Splunk e os comandos de SPL mais usados por analistas: filtros, stats, timechart, eval, rex, transaction e buscas prontas para investigação."

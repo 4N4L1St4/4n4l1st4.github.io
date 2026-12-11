@@ -1,7 +1,7 @@
 ---
 title: "Elastic Stack para o Blue Team: ingestão, KQL, ES|QL e mini-hunting"
 icone: database
-date: 2026-12-11 10:10:00 -0300
+date: 2026-12-10 13:30:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, elastic, kibana, kql, esql, hunting]
 description: "Como os logs entram no Elastic, o padrão de campos ECS, buscas com KQL e ES|QL e um roteiro de mini-hunting guiado pelo MITRE ATT&CK."

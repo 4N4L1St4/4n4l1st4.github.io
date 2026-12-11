@@ -1,7 +1,7 @@
 ---
 title: "IOC: indicadores de comprometimento e a Pirâmide da Dor"
 icone: fingerprint
-date: 2026-12-11 09:00:00 -0300
+date: 2026-12-10 12:50:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, ioc, threat intelligence, hunting]
 description: "O que são IOCs, como procurá-los no SIEM e no EDR, por que hashes e IPs envelhecem rápido e como usar a Pirâmide da Dor para priorizar."

@@ -1,7 +1,7 @@
 ---
 title: "Wireshark na prática: capturar, filtrar e investigar tráfego"
 icone: magnifying-glass-chart
-date: 2026-12-11 08:10:00 -0300
+date: 2026-12-10 12:40:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, wireshark, redes, pcap]
 description: "Como capturar tráfego, usar filtros de captura e de exibição, seguir conversas e reconhecer scans, C2 e exfiltração num PCAP."

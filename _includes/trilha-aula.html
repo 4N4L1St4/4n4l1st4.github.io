@@ -1,0 +1,38 @@
+{%- comment -%} Banner "aula X de N" (parte=topo) e navegação anterior/próxima dentro do nível (parte=fim). {%- endcomment -%}
+{%- assign _nivel = nil -%}
+{%- for n in site.data.trilha -%}
+  {%- if page.categories[0] == n.categoria -%}
+    {%- unless n.tema and page.categories[1] != n.tema -%}{%- assign _nivel = n -%}{%- break -%}{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if _nivel -%}
+  {%- include trilha-aulas.html n=_nivel -%}
+  {%- assign _i = 0 -%}
+  {%- for a in aulas -%}{%- if a.url == page.url -%}{%- assign _i = forloop.index -%}{%- endif -%}{%- endfor -%}
+  {%- capture urls -%}{% for a in aulas %}{{ a.url | relative_url }} {% endfor %}{%- endcapture -%}
+  {%- if include.parte == "topo" -%}
+    {% include trilha-estilo.html %}
+    <div class="aula-banner" style="--cor:{{ _nivel.cor }}" data-aulas="{{ urls }}">
+      <i class="{{ _nivel.icone }}" style="color:{{ _nivel.cor }}"></i>
+      <span><strong>{{ _nivel.nivel }} · {{ _nivel.nome }}</strong> · aula {{ _i }} de {{ aulas.size }}</span>
+      <div class="barra"><span></span></div>
+      <a href="{{ '/trilha/' | relative_url }}#{{ _nivel.id }}">ver trilha</a>
+    </div>
+  {%- else -%}
+    {%- assign _ant = _i | minus: 2 -%}
+    <div style="--cor:{{ _nivel.cor }}">
+      <button type="button" class="btn-concluir" data-url="{{ page.url | relative_url }}"
+        onclick="Trilha.set(this.dataset.url, !this.classList.contains('ok'))">Marcar aula como concluída</button>
+      <nav class="aula-nav" aria-label="Navegação da trilha">
+        {%- if _i > 1 -%}
+          <a href="{{ aulas[_ant].url | relative_url }}"><small>← Aula {{ _i | minus: 1 }}</small>{{ aulas[_ant].title }}</a>
+        {%- else -%}<span class="vazio"><small>Início do nível</small>{{ _nivel.nome }}</span>{%- endif -%}
+        {%- if _i < aulas.size -%}
+          <a class="prox" href="{{ aulas[_i].url | relative_url }}"><small>Aula {{ _i | plus: 1 }} →</small>{{ aulas[_i].title }}</a>
+        {%- else -%}
+          <a class="prox" href="{{ '/trilha/' | relative_url }}"><small>Fim do nível 🎉</small>Ver o próximo nível na trilha</a>
+        {%- endif -%}
+      </nav>
+    </div>
+  {%- endif -%}
+{%- endif -%}

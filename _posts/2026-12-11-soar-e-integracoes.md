@@ -1,7 +1,7 @@
 ---
 title: "SOAR e integrações: automatizando a resposta com segurança"
 icone: gears
-date: 2026-12-11 11:20:00 -0300
+date: 2026-12-10 15:20:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, soar, automação, webhook, api, playbook]
 description: "Como ferramentas de segurança conversam (syslog, API, webhook), o que é um SOAR, o que vale a pena automatizar e um exemplo de fluxo de enriquecimento e contenção."

@@ -1,7 +1,7 @@
 ---
 title: "Resposta a incidentes: o ciclo do NIST na prática"
 icone: truck-medical
-date: 2026-12-11 08:50:00 -0300
+date: 2026-12-10 14:10:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, resposta a incidentes, nist, csirt]
 description: "As fases da resposta a incidentes, o que fazer em cada uma, o que muda no NIST SP 800-61 revisão 3 e os erros que mais atrapalham uma investigação."

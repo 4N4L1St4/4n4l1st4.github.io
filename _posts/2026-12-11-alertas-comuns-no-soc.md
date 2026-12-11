@@ -1,7 +1,7 @@
 ---
 title: "Alertas comuns no SOC e como fazer a triagem"
 icone: bell
-date: 2026-12-11 10:40:00 -0300
+date: 2026-12-10 14:00:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, soc, triagem, alertas, falso positivo]
 description: "Os alertas que mais aparecem na fila de um SOC, a lógica de cada um, as perguntas de triagem, os falsos positivos típicos e como simular cada alerta em laboratório."

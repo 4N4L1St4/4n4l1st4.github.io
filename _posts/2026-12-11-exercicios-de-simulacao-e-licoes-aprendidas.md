@@ -1,7 +1,7 @@
 ---
 title: "Exercícios de simulação (tabletop) e lições aprendidas"
 icone: people-group
-date: 2026-12-11 11:40:00 -0300
+date: 2026-12-10 15:40:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, tabletop, simulado, lições aprendidas, ransomware, phishing]
 description: "Como planejar e conduzir um exercício de mesa de ransomware ou phishing, medir a resposta e escrever um relatório de lições aprendidas que gere melhorias reais."

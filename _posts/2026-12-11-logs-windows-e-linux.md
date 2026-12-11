@@ -1,7 +1,7 @@
 ---
 title: "Logs do Windows e do Linux: onde ficam, eventos que importam e como ler"
 icone: file-lines
-date: 2026-12-11 08:20:00 -0300
+date: 2026-12-10 12:30:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, logs, windows, linux, event id]
 description: "Os eventos do Windows e os arquivos do Linux que todo analista precisa conhecer, como consultá-los pela linha de comando e como identificar logon, criação de processo e persistência."

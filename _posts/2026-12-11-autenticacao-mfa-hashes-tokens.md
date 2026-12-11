@@ -1,7 +1,7 @@
 ---
 title: "Autenticação: senhas, hashes, MFA e tokens"
 icone: key
-date: 2026-12-11 08:30:00 -0300
+date: 2026-12-10 12:20:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, autenticação, mfa, hash, senhas, jwt]
 description: "Como senhas são armazenadas, por que alguns hashes são fracos, quais formas de MFA resistem a phishing e como tokens são roubados e reutilizados."

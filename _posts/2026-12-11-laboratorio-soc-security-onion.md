@@ -1,7 +1,7 @@
 ---
 title: "Laboratório de SOC em casa com Security Onion"
 icone: server
-date: 2026-12-11 09:30:00 -0300
+date: 2026-12-10 15:00:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, laboratório, security onion, zeek, suricata, elastic]
 description: "Como montar um laboratório de monitoramento com Security Onion, gerar tráfego e eventos de teste e treinar investigação como num SOC real."

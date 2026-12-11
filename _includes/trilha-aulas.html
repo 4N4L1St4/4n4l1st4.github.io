@@ -1,0 +1,8 @@
+{%- comment -%} Define `aulas`: posts do nível include.n (item de _data/trilha.yml), em ordem de date. {%- endcomment -%}
+{%- assign _cat = include.n.categoria -%}
+{%- assign aulas = site.posts | where_exp: "p", "p.categories[0] == _cat" -%}
+{%- if include.n.tema -%}
+  {%- assign _tema = include.n.tema -%}
+  {%- assign aulas = aulas | where_exp: "p", "p.categories[1] == _tema" -%}
+{%- endif -%}
+{%- assign aulas = aulas | sort: "date" -%}

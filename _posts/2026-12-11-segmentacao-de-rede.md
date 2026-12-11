@@ -1,7 +1,7 @@
 ---
 title: "Segmentação de rede, zonas de confiança e microsegmentação"
 icone: sitemap
-date: 2026-12-11 11:30:00 -0300
+date: 2026-12-10 15:30:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, segmentação, firewall, dmz, zero trust, arquitetura]
 description: "Por que segmentar a rede, como desenhar zonas de confiança, uma matriz de fluxos para um ambiente corporativo simples e como monitorar o tráfego entre zonas."

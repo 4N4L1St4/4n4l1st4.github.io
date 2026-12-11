@@ -1,0 +1,69 @@
+<style>
+  .trilha-hero{border-radius:1rem;padding:2rem 1.75rem;margin:0 0 1.75rem;background:radial-gradient(circle at 90% 10%,rgba(163,113,247,.28),transparent 55%),linear-gradient(135deg,#17132a,#0f0d1a);border:1px solid rgba(163,113,247,.35);color:#eee}
+  .trilha-hero h2{margin:0 0 .5rem;font-size:1.75rem;color:#fff}
+  .trilha-hero p{margin:0 0 1.1rem;color:#c9c4dc;max-width:46rem}
+  .trilha-hero .btn-trilha{display:inline-block;padding:.55rem 1.2rem;border-radius:2rem;background:#a371f7;color:#fff!important;font-weight:600;text-decoration:none;border:0}
+  .trilha-hero .btn-trilha:hover{background:#8b57e8}
+  .trilha-hero .btn-sec{background:transparent;border:1px solid #a371f7;margin-left:.5rem}
+  .trilha-mapa{position:relative;margin:0 0 2rem;padding-left:2.2rem}
+  .trilha-mapa:before{content:"";position:absolute;left:.95rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(#a371f7,#388bfd 35%,#f85149)}
+  .nivel-card{position:relative;display:block;margin:0 0 1rem;padding:1rem 1.2rem;border-radius:.8rem;background:var(--card-bg,#1e1e24);border:1px solid var(--card-border-color,rgba(255,255,255,.08));text-decoration:none!important;color:inherit!important;transition:transform .15s,border-color .15s}
+  a.nivel-card:hover{transform:translateX(4px);border-color:var(--cor)}
+  .nivel-card .bolinha{position:absolute;left:-1.85rem;top:1.15rem;width:1.6rem;height:1.6rem;border-radius:50%;background:#0f0d1a;border:2px solid var(--cor);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:var(--cor)}
+  .nivel-card .topo{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+  .nivel-card .rotulo{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cor)}
+  .nivel-card h3{margin:0;font-size:1.15rem}
+  .nivel-card .qtd{margin-left:auto;font-size:.8rem;opacity:.75}
+  .nivel-card p{margin:.4rem 0 .6rem;font-size:.92rem;opacity:.85}
+  .nivel-card.em-breve{opacity:.55;padding:.6rem 1.2rem;margin-bottom:.6rem}
+  .nivel-card.em-breve p{margin:.2rem 0 0;font-size:.85rem}
+  .nivel-card.em-breve .bolinha{top:.7rem}
+  .nivel-card .breve{font-size:.7rem;padding:.1rem .5rem;border-radius:1rem;border:1px solid currentColor;opacity:.8}
+  .barra{height:6px;border-radius:3px;background:rgba(127,127,127,.25);overflow:hidden}
+  .barra span{display:block;height:100%;width:0;background:var(--cor);transition:width .4s}
+  .barra-txt{font-size:.75rem;opacity:.7;margin-top:.25rem}
+  .lista-aulas{list-style:none;padding:0;margin:.5rem 0 1.5rem}
+  .lista-aulas li{display:flex;align-items:flex-start;gap:.75rem;padding:.55rem .25rem;border-bottom:1px solid rgba(127,127,127,.15)}
+  .lista-aulas .num{flex:0 0 2rem;height:2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;border:2px solid var(--cor);color:var(--cor)}
+  .lista-aulas li.feita .num{background:var(--cor);color:#fff}
+  .lista-aulas .desc{display:block;font-size:.85rem;opacity:.75}
+  .lista-aulas input{margin-top:.6rem;accent-color:var(--cor);cursor:pointer}
+  .aula-banner{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;padding:.7rem 1rem;margin:0 0 1.5rem;border-radius:.6rem;border-left:4px solid var(--cor);background:rgba(127,127,127,.08);font-size:.9rem}
+  .aula-banner .barra{flex:1 1 8rem;min-width:6rem}
+  .aula-nav{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.5rem 0 1rem}
+  .aula-nav a,.aula-nav .vazio{display:block;padding:.9rem 1rem;border-radius:.6rem;border:1px solid rgba(127,127,127,.3);text-decoration:none!important}
+  .aula-nav a:hover{border-color:var(--cor)}
+  .aula-nav small{display:block;opacity:.7;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em}
+  .aula-nav .prox{text-align:right}
+  .btn-concluir{margin:1rem 0 0;padding:.5rem 1.1rem;border-radius:2rem;border:2px solid var(--cor);background:transparent;color:inherit;font-weight:600;cursor:pointer}
+  .btn-concluir.ok{background:var(--cor);color:#fff}
+  .home-recentes{margin:.5rem 0 1rem;font-size:1.2rem}
+</style>
+<script>
+  /* Progresso de estudo fica só no navegador (localStorage), sem cadastro. */
+  window.Trilha = {
+    k: 'trilha-feitas',
+    get() { try { return JSON.parse(localStorage.getItem(this.k)) || {}; } catch (e) { return {}; } },
+    set(url, v) { const f = this.get(); if (v) f[url] = 1; else delete f[url]; localStorage.setItem(this.k, JSON.stringify(f)); this.pinta(); },
+    pinta() {
+      const f = this.get();
+      document.querySelectorAll('[data-aulas]').forEach(el => {
+        const urls = el.dataset.aulas.split(' ').filter(Boolean);
+        const n = urls.filter(u => f[u]).length;
+        el.querySelectorAll('.barra span').forEach(s => s.style.width = (urls.length ? 100 * n / urls.length : 0) + '%');
+        el.querySelectorAll('.barra-n').forEach(s => s.textContent = n);
+      });
+      document.querySelectorAll('[data-aula]').forEach(el => {
+        const ok = !!f[el.dataset.aula];
+        el.classList.toggle('feita', ok);
+        const cb = el.querySelector('input'); if (cb) cb.checked = ok;
+      });
+      document.querySelectorAll('.btn-concluir').forEach(b => {
+        const ok = !!f[b.dataset.url];
+        b.classList.toggle('ok', ok);
+        b.textContent = ok ? '✓ Aula concluída' : 'Marcar aula como concluída';
+      });
+    }
+  };
+  document.addEventListener('DOMContentLoaded', () => Trilha.pinta());
+</script>

@@ -1,7 +1,7 @@
 ---
 title: "Threat hunting: caçar ameaças que não geraram alerta"
 icone: crosshairs
-date: 2026-12-11 09:20:00 -0300
+date: 2026-12-10 14:50:00 -0300
 categories: [Blue Team, N1]
 tags: [blue team, threat hunting, hipótese, sysmon, mitre att&ck]
 description: "O que é threat hunting, os três tipos de caçada, como escrever uma hipótese e um exemplo completo do início ao relatório."

@@ -1,0 +1,24 @@
+{%- comment -%} Mapa dos níveis (cards com barra de progresso). include.ancora=true liga cada card à seção da aba Trilha. {%- endcomment -%}
+<div class="trilha-mapa">
+{%- for n in site.data.trilha -%}
+  {%- include trilha-aulas.html n=n -%}
+  {%- capture urls -%}{% for a in aulas %}{{ a.url | relative_url }} {% endfor %}{%- endcapture -%}
+  {%- if aulas.size > 0 -%}
+  <a class="nivel-card" style="--cor:{{ n.cor }}" href="{{ '/trilha/' | relative_url }}#{{ n.id }}" data-aulas="{{ urls }}">
+  {%- else -%}
+  <div class="nivel-card em-breve" style="--cor:{{ n.cor }}">
+  {%- endif -%}
+    <span class="bolinha"><i class="{{ n.icone }}"></i></span>
+    <div class="topo">
+      <span class="rotulo">{{ n.nivel }}</span>
+      <h3>{{ n.nome }}</h3>
+      {%- if aulas.size > 0 -%}<span class="qtd">{{ aulas.size }} aulas</span>{%- else -%}<span class="qtd breve">em breve</span>{%- endif -%}
+    </div>
+    <p>{{ n.resumo }}</p>
+    {%- if aulas.size > 0 -%}
+    <div class="barra"><span></span></div>
+    <div class="barra-txt"><span class="barra-n">0</span> de {{ aulas.size }} concluídas</div>
+    {%- endif -%}
+  {%- if aulas.size > 0 -%}</a>{%- else -%}</div>{%- endif -%}
+{%- endfor -%}
+</div>
